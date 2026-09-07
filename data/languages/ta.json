@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "கற்க, வரைய மற்றும் ஆராய",
+  "categories": {
+    "alphabet": {
+      "title": "எழுத்துக்கள்",
+      "description": "பெரிய மற்றும் சிறிய எழுத்துக்கள்"
+    },
+    "numbers": {
+      "title": "எண்கள்",
+      "description": "0 முதல் 20 வரை"
+    },
+    "words": {
+      "title": "சொற்கள்",
+      "description": "எளிய சொற்கள்"
+    },
+    "colors": {
+      "title": "நிறங்கள்",
+      "description": "நிறங்களைக் கற்க"
+    },
+    "shapes": {
+      "title": "வடிவங்கள்",
+      "description": "வடிவியல் வடிவங்கள்"
+    },
+    "days": {
+      "title": "நாட்கள்",
+      "description": "வாரத்தின் நாட்கள்"
+    },
+    "months": {
+      "title": "மாதங்கள்",
+      "description": "12 மாதங்கள்"
+    },
+    "music": {
+      "title": "இசை",
+      "description": "சைலோஃபோன் & பாடல்கள்"
+    },
+    "lineTracing": {
+      "title": "கோடு பயிற்சி",
+      "description": "தொடக்கக் கோடுகள்"
+    },
+    "puzzleGame": {
+      "title": "புதிர் விளையாட்டு",
+      "description": "சுழற்றி இணைக்கவும்"
+    },
+    "freeDraw": {
+      "title": "சுயாதீன வரைதல்",
+      "description": "திறந்த கேன்வாஸ்"
+    }
+  }
+}

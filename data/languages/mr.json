@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "शिका, ट्रेस करा आणि शोधा",
+  "categories": {
+    "alphabet": {
+      "title": "वर्णमाला",
+      "description": "मोठी आणि लहान अक्षरे"
+    },
+    "numbers": {
+      "title": "अंक",
+      "description": "० ते २०"
+    },
+    "words": {
+      "title": "शब्द",
+      "description": "सोपे शब्द"
+    },
+    "colors": {
+      "title": "रंग",
+      "description": "रंग शिका"
+    },
+    "shapes": {
+      "title": "आकार",
+      "description": "भौमितिक आकार"
+    },
+    "days": {
+      "title": "वार",
+      "description": "आठवड्याचे दिवस"
+    },
+    "months": {
+      "title": "महिने",
+      "description": "१२ महिने"
+    },
+    "music": {
+      "title": "संगीत",
+      "description": "झायलोफोन आणि गाणी"
+    },
+    "lineTracing": {
+      "title": "रेषा अनुरेखन",
+      "description": "लेखनपूर्व सराव रेषा"
+    },
+    "puzzleGame": {
+      "title": "कोडे खेळ",
+      "description": "फिरवा आणि जुळवा"
+    },
+    "freeDraw": {
+      "title": "मुक्त रेखाटन",
+      "description": "खुले कॅनव्हास"
+    }
+  }
+}

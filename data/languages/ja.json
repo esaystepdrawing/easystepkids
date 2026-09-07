@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "まなぼう、なぞろう、たんけんしよう",
+  "categories": {
+    "alphabet": {
+      "title": "アルファベット",
+      "description": "おおもじ と こもじ"
+    },
+    "numbers": {
+      "title": "すうじ",
+      "description": "0から20まで"
+    },
+    "words": {
+      "title": "ことば",
+      "description": "かんたんなことば"
+    },
+    "colors": {
+      "title": "いろ",
+      "description": "いろをおぼえよう"
+    },
+    "shapes": {
+      "title": "かたち",
+      "description": "いろんなかたち"
+    },
+    "days": {
+      "title": "ようび",
+      "description": "しゅうのようび"
+    },
+    "months": {
+      "title": "つき",
+      "description": "12のつき"
+    },
+    "music": {
+      "title": "おんがく",
+      "description": "もっきん と うた"
+    },
+    "lineTracing": {
+      "title": "せんのれんしゅう",
+      "description": "なぞりえ・うんぴつ"
+    },
+    "puzzleGame": {
+      "title": "パズルゲーム",
+      "description": "ルーレットであわせよう"
+    },
+    "freeDraw": {
+      "title": "じゆうなおえかき",
+      "description": "しろいキャンバス"
+    }
+  }
+}

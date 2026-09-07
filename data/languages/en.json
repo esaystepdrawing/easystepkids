@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "Learn, trace and explore",
+  "categories": {
+    "alphabet": {
+      "title": "Alphabets",
+      "description": "Upper & lower case"
+    },
+    "numbers": {
+      "title": "Numbers",
+      "description": "0 to 20"
+    },
+    "words": {
+      "title": "Words",
+      "description": "Simple words"
+    },
+    "colors": {
+      "title": "Colors",
+      "description": "Learn colors"
+    },
+    "shapes": {
+      "title": "Shapes",
+      "description": "Geometric shapes"
+    },
+    "days": {
+      "title": "Days",
+      "description": "Days of the week"
+    },
+    "months": {
+      "title": "Months",
+      "description": "12 months"
+    },
+    "music": {
+      "title": "Music",
+      "description": "Xylophone & songs"
+    },
+    "lineTracing": {
+      "title": "Line Tracing",
+      "description": "Pre-writing lines"
+    },
+    "puzzleGame": {
+      "title": "Puzzle Game",
+      "description": "Spin & match"
+    },
+    "freeDraw": {
+      "title": "Free Draw",
+      "description": "Open canvas"
+    }
+  }
+}

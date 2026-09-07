@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "શીખો, ટ્રેસ કરો અને શોધો",
+  "categories": {
+    "alphabet": {
+      "title": "મૂળાક્ષરો",
+      "description": "મોટા અને નાના અક્ષરો"
+    },
+    "numbers": {
+      "title": "સંખ્યાઓ",
+      "description": "૦ થી ૨૦"
+    },
+    "words": {
+      "title": "શબ્દો",
+      "description": "સરળ શબ્દો"
+    },
+    "colors": {
+      "title": "રંગો",
+      "description": "રંગો શીખો"
+    },
+    "shapes": {
+      "title": "આકારો",
+      "description": "ભૌમિતિક આકારો"
+    },
+    "days": {
+      "title": "દિવસો",
+      "description": "અઠવાડિયાના દિવસો"
+    },
+    "months": {
+      "title": "મહિનાઓ",
+      "description": "૧૨ મહિના"
+    },
+    "music": {
+      "title": "સંગીત",
+      "description": "ઝાયલોફોન અને ગીતો"
+    },
+    "lineTracing": {
+      "title": "રેખા ટ્રેસિંગ",
+      "description": "લેખન પૂર્વેની રેખાઓ"
+    },
+    "puzzleGame": {
+      "title": "પઝલ ગેમ",
+      "description": "ફેરવો અને જોડો"
+    },
+    "freeDraw": {
+      "title": "મુક્ત ડ્રોઇંગ",
+      "description": "ઓપન કેનવાસ"
+    }
+  }
+}

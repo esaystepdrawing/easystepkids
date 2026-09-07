@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "सीखें, ट्रेस करें और खोजें",
+  "categories": {
+    "alphabet": {
+      "title": "वर्णमाला",
+      "description": "बड़े और छोटे अक्षर"
+    },
+    "numbers": {
+      "title": "संख्याएं",
+      "description": "0 से 20 तक"
+    },
+    "words": {
+      "title": "शब्द",
+      "description": "सरल शब्द"
+    },
+    "colors": {
+      "title": "रंग",
+      "description": "रंग सीखें"
+    },
+    "shapes": {
+      "title": "आकार",
+      "description": "ज्यामितीय आकार"
+    },
+    "days": {
+      "title": "दिन",
+      "description": "सप्ताह के दिन"
+    },
+    "months": {
+      "title": "महीने",
+      "description": "12 महीने"
+    },
+    "music": {
+      "title": "संगीत",
+      "description": "ज़ाइलोफ़ोन और गीत"
+    },
+    "lineTracing": {
+      "title": "रेखा अनुरेखण",
+      "description": "लिखने से पहले की रेखाएं"
+    },
+    "puzzleGame": {
+      "title": "पहेली खेल",
+      "description": "घुमाएँ और मिलाएँ"
+    },
+    "freeDraw": {
+      "title": "मुक्त ड्राइंग",
+      "description": "खुला कैनवास"
+    }
+  }
+}

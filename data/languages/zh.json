@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "学习、描绘与探索",
+  "categories": {
+    "alphabet": {
+      "title": "字母",
+      "description": "大写与小写"
+    },
+    "numbers": {
+      "title": "数字",
+      "description": "0 到 20"
+    },
+    "words": {
+      "title": "单词",
+      "description": "简单词汇"
+    },
+    "colors": {
+      "title": "颜色",
+      "description": "学习颜色"
+    },
+    "shapes": {
+      "title": "形状",
+      "description": "几何图形"
+    },
+    "days": {
+      "title": "星期",
+      "description": "一星期的日子"
+    },
+    "months": {
+      "title": "月份",
+      "description": "12 个月份"
+    },
+    "music": {
+      "title": "音乐",
+      "description": "木琴与儿歌"
+    },
+    "lineTracing": {
+      "title": "线条练习",
+      "description": "控笔与描线"
+    },
+    "puzzleGame": {
+      "title": "拼图游戏",
+      "description": "转盘与配对"
+    },
+    "freeDraw": {
+      "title": "自由涂鸦",
+      "description": "自由画板"
+    }
+  }
+}

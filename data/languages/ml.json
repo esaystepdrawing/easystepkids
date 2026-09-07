@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "പഠിക്കുക, വരയ്ക്കുക, കണ്ടെത്തുക",
+  "categories": {
+    "alphabet": {
+      "title": "അക്ഷരമാല",
+      "description": "വലിയതും ചെറിയതുമായ അക്ഷരങ്ങൾ"
+    },
+    "numbers": {
+      "title": "അക്കങ്ങൾ",
+      "description": "0 മുതൽ 20 വരെ"
+    },
+    "words": {
+      "title": "വാക്കുകൾ",
+      "description": "ലളിതമായ വാക്കുകൾ"
+    },
+    "colors": {
+      "title": "നിറങ്ങൾ",
+      "description": "നിറങ്ങൾ പഠിക്കാം"
+    },
+    "shapes": {
+      "title": "രൂപങ്ങൾ",
+      "description": "ജ്യാമിതീയ രൂപങ്ങൾ"
+    },
+    "days": {
+      "title": "ദിവസങ്ങൾ",
+      "description": "ആഴ്ചയിലെ ദിവസങ്ങൾ"
+    },
+    "months": {
+      "title": "മാസങ്ങൾ",
+      "description": "12 മാസങ്ങൾ"
+    },
+    "music": {
+      "title": "സംഗീതം",
+      "description": "സൈലോഫോണും പാട്ടുകളും"
+    },
+    "lineTracing": {
+      "title": "വരകൾ പരിശീലിക്കാം",
+      "description": "എഴുത്തിന് മുന്നോടിയായുള്ള വരകൾ"
+    },
+    "puzzleGame": {
+      "title": "പസിൽ കളി",
+      "description": "കറക്കി യോജിപ്പിക്കുക"
+    },
+    "freeDraw": {
+      "title": "സ്വതന്ത്ര വര",
+      "description": "തുറന്ന ക്യാൻവാസ്"
+    }
+  }
+}

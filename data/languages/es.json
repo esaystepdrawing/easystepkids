@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "Aprende, traza y explora",
+  "categories": {
+    "alphabet": {
+      "title": "Alfabeto",
+      "description": "Mayúsculas y minúsculas"
+    },
+    "numbers": {
+      "title": "Números",
+      "description": "Del 0 al 20"
+    },
+    "words": {
+      "title": "Palabras",
+      "description": "Palabras sencillas"
+    },
+    "colors": {
+      "title": "Colores",
+      "description": "Aprende los colores"
+    },
+    "shapes": {
+      "title": "Figuras",
+      "description": "Formas geométricas"
+    },
+    "days": {
+      "title": "Días",
+      "description": "Días de la semana"
+    },
+    "months": {
+      "title": "Meses",
+      "description": "12 meses"
+    },
+    "music": {
+      "title": "Música",
+      "description": "Xilófono y canciones"
+    },
+    "lineTracing": {
+      "title": "Trazado de líneas",
+      "description": "Líneas de preescritura"
+    },
+    "puzzleGame": {
+      "title": "Juegos de ingenio",
+      "description": "Gira y combina"
+    },
+    "freeDraw": {
+      "title": "Dibujo libre",
+      "description": "Lienzo abierto"
+    }
+  }
+}

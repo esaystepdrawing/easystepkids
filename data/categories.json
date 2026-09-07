@@ -1,0 +1,57 @@
+[
+  {
+    "id": "alphabet",
+    "icon": "🔤",
+    "color": ["#5B8AF5", "#3B6CF4"]
+  },
+  {
+    "id": "numbers",
+    "icon": "🔢",
+    "color": ["#FF8C42", "#FF6B1A"]
+  },
+  {
+    "id": "words",
+    "icon": "📖",
+    "color": ["#20c7c7", "#167f87"]
+  },
+  {
+    "id": "colors",
+    "icon": "🎨",
+    "color": ["#ff3b68", "#c96b0f"]
+  },
+  {
+    "id": "shapes",
+    "icon": "⭐",
+    "color": ["#7957e8", "#3e6e93"]
+  },
+  {
+    "id": "days",
+    "icon": "📅",
+    "color": ["#f59e0b", "#d97706"]
+  },
+  {
+    "id": "months",
+    "icon": "🗓️",
+    "color": ["#ec4899", "#c2185b"]
+  },
+  {
+    "id": "music",
+    "icon": "🎵",
+    "color": ["#F43F5E", "#E11D48"]
+  },
+  {
+    "id": "lineTracing",
+    "icon": "〰️",
+    "color": ["#06B6D4", "#0891B2"]
+  },
+  {
+    "id": "puzzleGame",
+    "icon": "🧩",
+    "color": ["#8B5CF6", "#7C3AED"]
+  },
+  {
+    "id": "freeDraw",
+    "icon": "🖌️",
+    "color": ["#14b8a6", "#0d9488"]
+  }
+]

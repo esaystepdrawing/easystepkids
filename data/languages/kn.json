@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "ಕಲಿಯಿರಿ, ಟ್ರೇಸ್ ಮಾಡಿ ಮತ್ತು ಅನ್ವೇಷಿಸಿ",
+  "categories": {
+    "alphabet": {
+      "title": "ವರ್ಣಮಾಲೆ",
+      "description": "ದೊಡ್ಡ ಮತ್ತು ಸಣ್ಣ ಅಕ್ಷರಗಳು"
+    },
+    "numbers": {
+      "title": "ಸಂಖ್ಯೆಗಳು",
+      "description": "0 ರಿಂದ 20 ರವರೆಗೆ"
+    },
+    "words": {
+      "title": "ಪದಗಳು",
+      "description": "ಸರಳ ಪದಗಳು"
+    },
+    "colors": {
+      "title": "ಬಣ್ಣಗಳು",
+      "description": "ಬಣ್ಣಗಳನ್ನು ಕಲಿಯಿರಿ"
+    },
+    "shapes": {
+      "title": "ಆಕಾರಗಳು",
+      "description": "ಜ್ಯಾಮಿತೀಯ ಆಕಾರಗಳು"
+    },
+    "days": {
+      "title": "ದಿನಗಳು",
+      "description": "ವಾರದ ದಿನಗಳು"
+    },
+    "months": {
+      "title": "ತಿಂಗಳುಗಳು",
+      "description": "12 ತಿಂಗಳುಗಳು"
+    },
+    "music": {
+      "title": "ಸಂಗೀತ",
+      "description": "ಝೈಲೋಫೋನ್ ಮತ್ತು ಹಾಡುಗಳು"
+    },
+    "lineTracing": {
+      "title": "ಗೆರೆ ಅಭ್ಯಾಸ",
+      "description": "ಆರಂಭಿಕ ರೇಖೆಗಳು"
+    },
+    "puzzleGame": {
+      "title": "ಪಜಲ್ ಆಟ",
+      "description": "ತಿರುಗಿಸಿ ಮತ್ತು ಹೊಂದಿಸಿ"
+    },
+    "freeDraw": {
+      "title": "ಉಚಿತ ಡ್ರಾಯಿಂಗ್",
+      "description": "ಮುಕ್ತ ಕ್ಯಾನ್ವಾಸ್"
+    }
+  }
+}

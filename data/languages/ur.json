@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "سیکھیں، ٹریس کریں اور دریافت کریں",
+  "categories": {
+    "alphabet": {
+      "title": "حروف تہجی",
+      "description": "بڑے اور چھوٹے حروف"
+    },
+    "numbers": {
+      "title": "نمبرز",
+      "description": "0 سے 20 تک"
+    },
+    "words": {
+      "title": "الفاظ",
+      "description": "آسان الفاظ"
+    },
+    "colors": {
+      "title": "رنگ",
+      "description": "رنگ سیکھیں"
+    },
+    "shapes": {
+      "title": "اشکال",
+      "description": "ہندسی اشکال"
+    },
+    "days": {
+      "title": "دن",
+      "description": "ہفتے کے دن"
+    },
+    "months": {
+      "title": "مہینے",
+      "description": "12 مہینے"
+    },
+    "music": {
+      "title": "موسیقی",
+      "description": "زائلوفون اور گانے"
+    },
+    "lineTracing": {
+      "title": "لکیریں ٹریس کریں",
+      "description": "لکھائی سے پہلے کی لکیریں"
+    },
+    "puzzleGame": {
+      "title": "پہیلی کا کھیل",
+      "description": "گھمائیں اور ملائیں"
+    },
+    "freeDraw": {
+      "title": "آزادانہ ڈرائنگ",
+      "description": "کھلا کینوس"
+    }
+  }
+}

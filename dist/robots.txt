@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /.git/
+Sitemap: https://easystepkids.com/sitemap.xml

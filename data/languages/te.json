@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "నేర్చుకోండి, గీయండి మరియు అన్వేషించండి",
+  "categories": {
+    "alphabet": {
+      "title": "అక్షరమాల",
+      "description": "పెద్ద & చిన్న అక్షరాలు"
+    },
+    "numbers": {
+      "title": "అంకెలు",
+      "description": "0 నుండి 20 వరకు"
+    },
+    "words": {
+      "title": "పదాలు",
+      "description": "సరళమైన పదాలు"
+    },
+    "colors": {
+      "title": "రంగులు",
+      "description": "రంగులు నేర్చుకోండి"
+    },
+    "shapes": {
+      "title": "ఆకారాలు",
+      "description": "జ్యామితీయ ఆకారాలు"
+    },
+    "days": {
+      "title": "రోజులు",
+      "description": "వారంలోని రోజులు"
+    },
+    "months": {
+      "title": "నెలలు",
+      "description": "12 నెలలు"
+    },
+    "music": {
+      "title": "సంగీతం",
+      "description": "జైలోఫోన్ & పాటలు"
+    },
+    "lineTracing": {
+      "title": "గీతల సాధన",
+      "description": "ప్రాథమిక గీతలు"
+    },
+    "puzzleGame": {
+      "title": "పజిల్ గేమ్",
+      "description": "తిప్పండి & జతపరచండి"
+    },
+    "freeDraw": {
+      "title": "ఉచిత డ్రాయింగ్",
+      "description": "ఓపెన్ కాన్వాస్"
+    }
+  }
+}

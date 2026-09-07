@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "Aprenda, trace e explore",
+  "categories": {
+    "alphabet": {
+      "title": "Alfabeto",
+      "description": "Maiúsculas e minúsculas"
+    },
+    "numbers": {
+      "title": "Números",
+      "description": "0 a 20"
+    },
+    "words": {
+      "title": "Palavras",
+      "description": "Palavras simples"
+    },
+    "colors": {
+      "title": "Cores",
+      "description": "Aprenda as cores"
+    },
+    "shapes": {
+      "title": "Formas",
+      "description": "Formas geométricas"
+    },
+    "days": {
+      "title": "Dias",
+      "description": "Dias da semana"
+    },
+    "months": {
+      "title": "Meses",
+      "description": "12 meses"
+    },
+    "music": {
+      "title": "Música",
+      "description": "Xilofone e canções"
+    },
+    "lineTracing": {
+      "title": "Traçado de linhas",
+      "description": "Linhas de pré-escrita"
+    },
+    "puzzleGame": {
+      "title": "Jogo de quebra-cabeça",
+      "description": "Girar e combinar"
+    },
+    "freeDraw": {
+      "title": "Desenho livre",
+      "description": "Tela aberta"
+    }
+  }
+}

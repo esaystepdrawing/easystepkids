@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "Apprendre, tracer et explorer",
+  "categories": {
+    "alphabet": {
+      "title": "Alphabet",
+      "description": "Majuscules et minuscules"
+    },
+    "numbers": {
+      "title": "Nombres",
+      "description": "De 0 à 20"
+    },
+    "words": {
+      "title": "Mots",
+      "description": "Mots simples"
+    },
+    "colors": {
+      "title": "Couleurs",
+      "description": "Apprendre les couleurs"
+    },
+    "shapes": {
+      "title": "Formes",
+      "description": "Formes géométriques"
+    },
+    "days": {
+      "title": "Jours",
+      "description": "Jours de la semaine"
+    },
+    "months": {
+      "title": "Mois",
+      "description": "12 mois"
+    },
+    "music": {
+      "title": "Musique",
+      "description": "Xylophone et chansons"
+    },
+    "lineTracing": {
+      "title": "Tracé de lignes",
+      "description": "Lignes d'écriture préparatoire"
+    },
+    "puzzleGame": {
+      "title": "Jeu de puzzle",
+      "description": "Tourner et associer"
+    },
+    "freeDraw": {
+      "title": "Dessin libre",
+      "description": "Toile ouverte"
+    }
+  }
+}

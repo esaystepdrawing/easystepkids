@@ -1,0 +1,49 @@
+{
+  "categoriesTitle": "Lernen, nachspuren und entdecken",
+  "categories": {
+    "alphabet": {
+      "title": "Alphabet",
+      "description": "Groß- & Kleinbuchstaben"
+    },
+    "numbers": {
+      "title": "Zahlen",
+      "description": "0 bis 20"
+    },
+    "words": {
+      "title": "Wörter",
+      "description": "Einfache Wörter"
+    },
+    "colors": {
+      "title": "Farben",
+      "description": "Farben lernen"
+    },
+    "shapes": {
+      "title": "Formen",
+      "description": "Geometrische Formen"
+    },
+    "days": {
+      "title": "Tage",
+      "description": "Wochentage"
+    },
+    "months": {
+      "title": "Monate",
+      "description": "12 Monate"
+    },
+    "music": {
+      "title": "Musik",
+      "description": "Xylophon & Lieder"
+    },
+    "lineTracing": {
+      "title": "Linienspuren",
+      "description": "Schwungübungen"
+    },
+    "puzzleGame": {
+      "title": "Puzzlespiel",
+      "description": "Drehen & Zuordnen"
+    },
+    "freeDraw": {
+      "title": "Freies Zeichnen",
+      "description": "Offene Leinwand"
+    }
+  }
+}
