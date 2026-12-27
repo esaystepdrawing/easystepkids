@@ -6,8 +6,8 @@
 set -e
 
 # Configuration
-S3_BUCKET="easystepkids-website"
-DISTRIBUTION_ID="E1234567890ABC"  # Replace with your CloudFront distribution ID
+S3_BUCKET="easystepkids.com"
+DISTRIBUTION_ID="E114OEE0ZIVS9X"  # Replace with your CloudFront distribution ID
 REGION="us-east-1"
 
 echo "🚀 EasyStepKids Deployment Script"

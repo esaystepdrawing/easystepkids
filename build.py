@@ -44,65 +44,65 @@ FOCUS_COPY = {
     'items': [
       ('No More Paper or PDF Needed', 'Everything children need for practice and play is right inside the app.'),
       ('No More Home Screen Cluttering', 'One focused learning space replaces scattered worksheets and downloads.'),
-      ('English Learning Is FREE', 'Start building confidence with accessible English activities at no cost.'),
+      ('Everything Is FREE', 'All languages, games and activities at no cost. No ads, no purchases.'),
       ('Loved by Parents and Teachers', 'A calm, practical learning tool made for everyday routines.'),
     ],
   },
   'hi': {
     'kicker': 'खेल-खेल में सीखना', 'title': 'सरल सीखना। स्पष्ट ध्यान।',
-    'items': [('कागज़ या PDF की ज़रूरत नहीं', 'अभ्यास और खेल के लिए सब कुछ ऐप में है.'), ('होम स्क्रीन पर कोई अव्यवस्था नहीं', 'एक केंद्रित सीखने की जगह बिखरी वर्कशीट और डाउनलोड की जगह लेती है.'), ('अंग्रेज़ी सीखना मुफ़्त है', 'बिना किसी शुल्क के अंग्रेज़ी गतिविधियों से आत्मविश्वास बढ़ाएँ.'), ('माता-पिता और शिक्षकों को पसंद', 'रोज़मर्रा के लिए शांत और उपयोगी सीखने का साधन.')],
+    'items': [('कागज़ या PDF की ज़रूरत नहीं', 'अभ्यास और खेल के लिए सब कुछ ऐप में है.'), ('होम स्क्रीन पर कोई अव्यवस्था नहीं', 'एक केंद्रित सीखने की जगह बिखरी वर्कशीट और डाउनलोड की जगह लेती है.'), ('सब कुछ मुफ़्त है', 'सभी भाषाएँ, खेल और गतिविधियाँ बिना किसी शुल्क के. कोई विज्ञापन नहीं, कोई खरीदारी नहीं.'), ('माता-पिता और शिक्षकों को पसंद', 'रोज़मर्रा के लिए शांत और उपयोगी सीखने का साधन.')],
   },
   'te': {
     'kicker': 'ఆటపాటలతో అభ్యాసం', 'title': 'సులభమైన అభ్యాసం. స్పష్టమైన దృష్టి.',
-    'items': [('పేపర్ లేదా PDF అవసరం లేదు', 'అభ్యాసం మరియు ఆటకు కావలసినవన్నీ యాప్‌లోనే ఉన్నాయి.'), ('హోమ్ స్క్రీన్‌లో గందరగోళం లేదు', 'ఒకే కేంద్రీకృత అభ్యాస స్థలం వర్క్‌షీట్లు మరియు డౌన్‌లోడ్‌లను భర్తీ చేస్తుంది.'), ('ఇంగ్లీష్ అభ్యాసం ఉచితం', 'ఖర్చు లేకుండా ఇంగ్లీష్ కార్యకలాపాలతో నమ్మకాన్ని పెంచుకోండి.'), ('తల్లిదండ్రులు మరియు ఉపాధ్యాయులకు ఇష్టం', 'ప్రతిరోజూ ఉపయోగించడానికి ప్రశాంతమైన, ఆచరణాత్మక సాధనం.')],
+    'items': [('పేపర్ లేదా PDF అవసరం లేదు', 'అభ్యాసం మరియు ఆటకు కావలసినవన్నీ యాప్‌లోనే ఉన్నాయి.'), ('హోమ్ స్క్రీన్‌లో గందరగోళం లేదు', 'ఒకే కేంద్రీకృత అభ్యాస స్థలం వర్క్‌షీట్లు మరియు డౌన్‌లోడ్‌లను భర్తీ చేస్తుంది.'), ('అన్నీ ఉచితం', 'అన్ని భాషలు, ఆటలు మరియు కార్యకలాపాలు ఎలాంటి ఖర్చు లేకుండా. ప్రకటనలు లేవు, కొనుగోళ్లు లేవు.'), ('తల్లిదండ్రులు మరియు ఉపాధ్యాయులకు ఇష్టం', 'ప్రతిరోజూ ఉపయోగించడానికి ప్రశాంతమైన, ఆచరణాత్మక సాధనం.')],
   },
   'ta': {
     'kicker': 'விளையாட்டுடன் கற்றல்', 'title': 'எளிய கற்றல். தெளிவான கவனம்.',
-    'items': [('காகிதம் அல்லது PDF தேவையில்லை', 'பயிற்சிக்கும் விளையாட்டிற்கும் தேவையான அனைத்தும் செயலியில் உள்ளது.'), ('முகப்புத் திரையில் குழப்பம் இல்லை', 'ஒரே கற்றல் இடம் சிதறிய பணித்தாள்கள் மற்றும் பதிவிறக்கங்களை மாற்றுகிறது.'), ('ஆங்கிலக் கற்றல் இலவசம்', 'கட்டணமின்றி ஆங்கில செயல்பாடுகளால் நம்பிக்கையை வளர்த்துக் கொள்ளுங்கள்.'), ('பெற்றோர்களும் ஆசிரியர்களும் விரும்புகின்றனர்', 'தினசரி பயன்பாட்டிற்கான அமைதியான, பயனுள்ள கற்றல் கருவி.')],
+    'items': [('காகிதம் அல்லது PDF தேவையில்லை', 'பயிற்சிக்கும் விளையாட்டிற்கும் தேவையான அனைத்தும் செயலியில் உள்ளது.'), ('முகப்புத் திரையில் குழப்பம் இல்லை', 'ஒரே கற்றல் இடம் சிதறிய பணித்தாள்கள் மற்றும் பதிவிறக்கங்களை மாற்றுகிறது.'), ('அனைத்தும் இலவசம்', 'அனைத்து மொழிகள், விளையாட்டுகள் மற்றும் செயல்பாடுகள் கட்டணமின்றி. விளம்பரங்கள் இல்லை, வாங்குதல்கள் இல்லை.'), ('பெற்றோர்களும் ஆசிரியர்களும் விரும்புகின்றனர்', 'தினசரி பயன்பாட்டிற்கான அமைதியான, பயனுள்ள கற்றல் கருவி.')],
   },
   'gu': {
     'kicker': 'રમતિયાળ રીતે શીખવું', 'title': 'સરળ શિક્ષણ. સ્પષ્ટ ધ્યાન.',
-    'items': [('કાગળ અથવા PDFની જરૂર નથી', 'અભ્યાસ અને રમત માટે જરૂરી બધું એપમાં જ છે.'), ('હોમ સ્ક્રીન પર અવ્યવસ્થા નથી', 'એક કેન્દ્રિત શીખવાની જગ્યા વર્કશીટ અને ડાઉનલોડને બદલે છે.'), ('અંગ્રેજી શીખવું મફત છે', 'કોઈ ખર્ચ વિના અંગ્રેજી પ્રવૃત્તિઓથી આત્મવિશ્વાસ વધારો.'), ('માતા-પિતા અને શિક્ષકોને ગમે છે', 'રોજિંદા ઉપયોગ માટે શાંત અને ઉપયોગી શીખવાનું સાધન.')],
+    'items': [('કાગળ અથવા PDFની જરૂર નથી', 'અભ્યાસ અને રમત માટે જરૂરી બધું એપમાં જ છે.'), ('હોમ સ્ક્રીન પર અવ્યવસ્થા નથી', 'એક કેન્દ્રિત શીખવાની જગ્યા વર્કશીટ અને ડાઉનલોડને બદલે છે.'), ('બધું જ મફત છે', 'બધી ભાષાઓ, રમતો અને પ્રવૃત્તિઓ કોઈ ખર્ચ વિના. કોઈ જાહેરાત નહીં, કોઈ ખરીદી નહીં.'), ('માતા-પિતા અને શિક્ષકોને ગમે છે', 'રોજિંદા ઉપયોગ માટે શાંત અને ઉપયોગી શીખવાનું સાધન.')],
   },
   'mr': {
     'kicker': 'खेळातून शिकणे', 'title': 'सोपे शिक्षण. स्पष्ट लक्ष.',
-    'items': [('कागद किंवा PDFची गरज नाही', 'सराव आणि खेळासाठी आवश्यक सर्व काही अॅपमध्ये आहे.'), ('होम स्क्रीनवर गोंधळ नाही', 'एक केंद्रित शिकण्याची जागा वर्कशीट आणि डाउनलोडची जागा घेते.'), ('इंग्रजी शिकणे मोफत आहे', 'कोणत्याही शुल्काशिवाय इंग्रजी उपक्रमांमधून आत्मविश्वास वाढवा.'), ('पालक आणि शिक्षकांना आवडते', 'दररोजच्या वापरासाठी शांत आणि उपयुक्त शिक्षण साधन.')],
+    'items': [('कागद किंवा PDFची गरज नाही', 'सराव आणि खेळासाठी आवश्यक सर्व काही अॅपमध्ये आहे.'), ('होम स्क्रीनवर गोंधळ नाही', 'एक केंद्रित शिकण्याची जागा वर्कशीट आणि डाउनलोडची जागा घेते.'), ('सर्व काही मोफत आहे', 'सर्व भाषा, खेळ आणि उपक्रम कोणत्याही शुल्काशिवाय. जाहिराती नाहीत, खरेदी नाही.'), ('पालक आणि शिक्षकांना आवडते', 'दररोजच्या वापरासाठी शांत आणि उपयुक्त शिक्षण साधन.')],
   },
   'ur': {
     'kicker': 'کھیل کھیل میں سیکھیں', 'title': 'آسان سیکھنا۔ واضح توجہ۔',
-    'items': [('کاغذ یا PDF کی ضرورت نہیں', 'مشق اور کھیل کے لیے سب کچھ ایپ میں موجود ہے۔'), ('ہوم اسکرین پر کوئی بے ترتیبی نہیں', 'ایک مرکوز تعلیمی جگہ بکھری ورک شیٹس اور ڈاؤن لوڈز کی جگہ لیتی ہے۔'), ('انگریزی سیکھنا مفت ہے', 'بغیر کسی قیمت کے انگریزی سرگرمیوں سے اعتماد بڑھائیں۔'), ('والدین اور اساتذہ کو پسند ہے', 'روزمرہ استعمال کے لیے پرسکون اور عملی تعلیمی ذریعہ۔')],
+    'items': [('کاغذ یا PDF کی ضرورت نہیں', 'مشق اور کھیل کے لیے سب کچھ ایپ میں موجود ہے۔'), ('ہوم اسکرین پر کوئی بے ترتیبی نہیں', 'ایک مرکوز تعلیمی جگہ بکھری ورک شیٹس اور ڈاؤن لوڈز کی جگہ لیتی ہے۔'), ('سب کچھ مفت ہے', 'تمام زبانیں، کھیل اور سرگرمیاں بغیر کسی قیمت کے۔ نہ اشتہارات، نہ خریداری۔'), ('والدین اور اساتذہ کو پسند ہے', 'روزمرہ استعمال کے لیے پرسکون اور عملی تعلیمی ذریعہ۔')],
   },
   'ml': {
     'kicker': 'കളിയിലൂടെ പഠനം', 'title': 'ലളിതമായ പഠനം. വ്യക്തമായ ശ്രദ്ധ.',
-    'items': [('പേപ്പറോ PDF-ഓ ആവശ്യമില്ല', 'പരിശീലനത്തിനും കളിക്കുമുള്ളതെല്ലാം ആപ്പിൽ തന്നെ ഉണ്ട്.'), ('ഹോം സ്ക്രീനിൽ അലങ്കോലമില്ല', 'ഒറ്റ പഠനസ്ഥലം വർക്ക്‌ഷീറ്റുകളും ഡൗൺലോഡുകളും മാറ്റിസ്ഥാപിക്കുന്നു.'), ('ഇംഗ്ലീഷ് പഠനം സൗജന്യം', 'ചെലവില്ലാതെ ഇംഗ്ലീഷ് പ്രവർത്തനങ്ങളിലൂടെ ആത്മവിശ്വാസം വളർത്തൂ.'), ('മാതാപിതാക്കൾക്കും അധ്യാപകർക്കും ഇഷ്ടം', 'ദൈനംദിന ഉപയോഗത്തിനുള്ള ശാന്തവും പ്രായോഗികവുമായ ഉപകരണം.')],
+    'items': [('പേപ്പറോ PDF-ഓ ആവശ്യമില്ല', 'പരിശീലനത്തിനും കളിക്കുമുള്ളതെല്ലാം ആപ്പിൽ തന്നെ ഉണ്ട്.'), ('ഹോം സ്ക്രീനിൽ അലങ്കോലമില്ല', 'ഒറ്റ പഠനസ്ഥലം വർക്ക്‌ഷീറ്റുകളും ഡൗൺലോഡുകളും മാറ്റിസ്ഥാപിക്കുന്നു.'), ('എല്ലാം സൗജന്യം', 'എല്ലാ ഭാഷകളും കളികളും പ്രവർത്തനങ്ങളും ചെലവില്ലാതെ. പരസ്യങ്ങളില്ല, വാങ്ങലുകളില്ല.'), ('മാതാപിതാക്കൾക്കും അധ്യാപകർക്കും ഇഷ്ടം', 'ദൈനംദിന ഉപയോഗത്തിനുള്ള ശാന്തവും പ്രായോഗികവുമായ ഉപകരണം.')],
   },
   'kn': {
     'kicker': 'ಆಟದ ಮೂಲಕ ಕಲಿಕೆ', 'title': 'ಸರಳ ಕಲಿಕೆ. ಸ್ಪಷ್ಟ ಗಮನ.',
-    'items': [('ಕಾಗದ ಅಥವಾ PDF ಅಗತ್ಯವಿಲ್ಲ', 'ಅಭ್ಯಾಸ ಮತ್ತು ಆಟಕ್ಕೆ ಬೇಕಾದ ಎಲ್ಲವೂ ಆ್ಯಪ್‌ನಲ್ಲಿದೆ.'), ('ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಗೊಂದಲವಿಲ್ಲ', 'ಒಂದು ಕೇಂದ್ರೀಕೃತ ಕಲಿಕಾ ಸ್ಥಳವು ವರ್ಕ್‌ಶೀಟ್ ಮತ್ತು ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಬದಲಿಸುತ್ತದೆ.'), ('ಇಂಗ್ಲಿಷ್ ಕಲಿಕೆ ಉಚಿತ', 'ಯಾವುದೇ ವೆಚ್ಚವಿಲ್ಲದೆ ಇಂಗ್ಲಿಷ್ ಚಟುವಟಿಕೆಗಳಿಂದ ಆತ್ಮವಿಶ್ವಾಸ ಬೆಳೆಸಿಕೊಳ್ಳಿ.'), ('ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರು ಮೆಚ್ಚುತ್ತಾರೆ', 'ದೈನಂದಿನ ಬಳಕೆಗೆ ಶಾಂತ ಮತ್ತು ಉಪಯುಕ್ತ ಕಲಿಕಾ ಸಾಧನ.')],
+    'items': [('ಕಾಗದ ಅಥವಾ PDF ಅಗತ್ಯವಿಲ್ಲ', 'ಅಭ್ಯಾಸ ಮತ್ತು ಆಟಕ್ಕೆ ಬೇಕಾದ ಎಲ್ಲವೂ ಆ್ಯಪ್‌ನಲ್ಲಿದೆ.'), ('ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಗೊಂದಲವಿಲ್ಲ', 'ಒಂದು ಕೇಂದ್ರೀಕೃತ ಕಲಿಕಾ ಸ್ಥಳವು ವರ್ಕ್‌ಶೀಟ್ ಮತ್ತು ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಬದಲಿಸುತ್ತದೆ.'), ('ಎಲ್ಲವೂ ಉಚಿತ', 'ಎಲ್ಲಾ ಭಾಷೆಗಳು, ಆಟಗಳು ಮತ್ತು ಚಟುವಟಿಕೆಗಳು ಯಾವುದೇ ವೆಚ್ಚವಿಲ್ಲದೆ. ಜಾಹೀರಾತುಗಳಿಲ್ಲ, ಖರೀದಿಗಳಿಲ್ಲ.'), ('ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರು ಮೆಚ್ಚುತ್ತಾರೆ', 'ದೈನಂದಿನ ಬಳಕೆಗೆ ಶಾಂತ ಮತ್ತು ಉಪಯುಕ್ತ ಕಲಿಕಾ ಸಾಧನ.')],
   },
   'es': {
     'kicker': 'Aprender jugando', 'title': 'Aprendizaje sencillo. Enfoque claro.',
-    'items': [('No necesitas papel ni PDF', 'Todo lo que necesitan para practicar y jugar está dentro de la app.'), ('Sin desorden en la pantalla de inicio', 'Un espacio de aprendizaje reemplaza las hojas y descargas dispersas.'), ('Aprender inglés es GRATIS', 'Desarrolla confianza con actividades de inglés sin costo.'), ('Les encanta a padres y profesores', 'Una herramienta tranquila y práctica para cada día.')],
+    'items': [('No necesitas papel ni PDF', 'Todo lo que necesitan para practicar y jugar está dentro de la app.'), ('Sin desorden en la pantalla de inicio', 'Un espacio de aprendizaje reemplaza las hojas y descargas dispersas.'), ('Todo es GRATIS', 'Todos los idiomas, juegos y actividades sin costo. Sin anuncios ni compras.'), ('Les encanta a padres y profesores', 'Una herramienta tranquila y práctica para cada día.')],
   },
   'de': {
     'kicker': 'Spielerisch lernen', 'title': 'Einfach lernen. Klarer Fokus.',
-    'items': [('Kein Papier oder PDF nötig', 'Alles zum Üben und Spielen ist direkt in der App.'), ('Kein Durcheinander auf dem Startbildschirm', 'Ein konzentrierter Lernort ersetzt verstreute Arbeitsblätter und Downloads.'), ('Englisch lernen ist KOSTENLOS', 'Mit kostenlosen Englischübungen Selbstvertrauen aufbauen.'), ('Von Eltern und Lehrern geliebt', 'Ein ruhiges, praktisches Lernwerkzeug für den Alltag.')],
+    'items': [('Kein Papier oder PDF nötig', 'Alles zum Üben und Spielen ist direkt in der App.'), ('Kein Durcheinander auf dem Startbildschirm', 'Ein konzentrierter Lernort ersetzt verstreute Arbeitsblätter und Downloads.'), ('Alles ist KOSTENLOS', 'Alle Sprachen, Spiele und Aktivitäten ohne Kosten. Keine Werbung, keine Käufe.'), ('Von Eltern und Lehrern geliebt', 'Ein ruhiges, praktisches Lernwerkzeug für den Alltag.')],
   },
   'fr': {
     'kicker': 'Apprendre en jouant', 'title': 'Apprentissage simple. Attention claire.',
-    'items': [("Plus besoin de papier ni de PDF", "Tout ce qu'il faut pour pratiquer et jouer est dans l'application."), ("Un écran d'accueil sans encombrement", "Un espace d'apprentissage remplace les feuilles et téléchargements dispersés."), ("L'apprentissage de l'anglais est GRATUIT", "Développez la confiance avec des activités d'anglais gratuites."), ("Adoré par les parents et les enseignants", "Un outil calme et pratique pour le quotidien.")],
+    'items': [("Plus besoin de papier ni de PDF", "Tout ce qu'il faut pour pratiquer et jouer est dans l'application."), ("Un écran d'accueil sans encombrement", "Un espace d'apprentissage remplace les feuilles et téléchargements dispersés."), ('Tout est GRATUIT', 'Toutes les langues, tous les jeux et toutes les activités sans frais. Sans publicité ni achat.'), ("Adoré par les parents et les enseignants", "Un outil calme et pratique pour le quotidien.")],
   },
   'pt': {
     'kicker': 'Aprender brincando', 'title': 'Aprendizado simples. Foco claro.',
-    'items': [('Sem necessidade de papel ou PDF', 'Tudo para praticar e brincar está dentro do aplicativo.'), ('Sem bagunça na tela inicial', 'Um espaço de aprendizagem substitui folhas e downloads espalhados.'), ('Aprender inglês é GRÁTIS', 'Desenvolva confiança com atividades de inglês sem custo.'), ('Adorado por pais e professores', 'Uma ferramenta calma e prática para o dia a dia.')],
+    'items': [('Sem necessidade de papel ou PDF', 'Tudo para praticar e brincar está dentro do aplicativo.'), ('Sem bagunça na tela inicial', 'Um espaço de aprendizagem substitui folhas e downloads espalhados.'), ('Tudo é GRÁTIS', 'Todos os idiomas, jogos e atividades sem custo. Sem anúncios e sem compras.'), ('Adorado por pais e professores', 'Uma ferramenta calma e prática para o dia a dia.')],
   },
   'ja': {
     'kicker': '遊びながら学ぶ', 'title': 'シンプルな学び。明確な集中。',
-    'items': [('紙やPDFはもう必要ありません', '練習や遊びに必要なものがすべてアプリにあります。'), ('ホーム画面が散らかりません', 'ひとつの学習スペースでワークシートやダウンロードを整理できます。'), ('英語学習は無料です', '無料の英語アクティビティで自信を育てましょう。'), ('保護者と先生に好評です', '毎日の学習に使える、落ち着いた実用的なツールです。')],
+    'items': [('紙やPDFはもう必要ありません', '練習や遊びに必要なものがすべてアプリにあります。'), ('ホーム画面が散らかりません', 'ひとつの学習スペースでワークシートやダウンロードを整理できます。'), ('すべて無料です', 'すべての言語、ゲーム、アクティビティが無料。広告も課金もありません。'), ('保護者と先生に好評です', '毎日の学習に使える、落ち着いた実用的なツールです。')],
   },
   'zh': {
     'kicker': '寓教于乐', 'title': '简单学习。专注清晰。',
-    'items': [('不再需要纸张或 PDF', '练习和游戏所需的一切都在应用中。'), ('主屏幕不再杂乱', '一个专注的学习空间取代分散的练习册和下载内容。'), ('英语学习完全免费', '通过免费的英语活动建立学习信心。'), ('深受家长和老师喜爱', '适合日常使用的轻松实用学习工具。')],
+    'items': [('不再需要纸张或 PDF', '练习和游戏所需的一切都在应用中。'), ('主屏幕不再杂乱', '一个专注的学习空间取代分散的练习册和下载内容。'), ('一切完全免费', '所有语言、游戏和活动均免费。无广告，无内购。'), ('深受家长和老师喜爱', '适合日常使用的轻松实用学习工具。')],
   },
 }
 
